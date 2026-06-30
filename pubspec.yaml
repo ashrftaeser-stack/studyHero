@@ -1,0 +1,45 @@
+name: study_hero
+description: A complete Arabic Quiz application designed with Material 3, levels, custom avatar shops, local persistence, sound effects, and clean architecture.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State management
+  provider: ^6.0.5
+  
+  # Local storage for saving coins, level progression, achievements
+  shared_preferences: ^2.2.2
+  
+  # Animations and progress indicators
+  percent_indicator: ^4.2.3
+  flutter_animate: ^4.2.0.1
+  
+  # For audio feedback on correct/wrong answers (Web & Mobile support)
+  audioplayers: ^5.2.1
+  
+  # Modern card grids and responsive lists
+  google_fonts: ^5.1.0
+  flutter_svg: ^2.0.7
+  lucide_icons: ^0.300.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  
+  # RTL locale and assets setup
+  assets:
+    - assets/sounds/correct.mp3
+    - assets/sounds/wrong.mp3
+    - assets/sounds/daily_reward.mp3
+    - assets/avatars/
